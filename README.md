@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hellow
 
 <!--
 **aarushbhujel976-lgtm/aarushbhujel976-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I am Aarush Bhujel.
+
+🔭Currently Working On some projects. Mainly on BaalVikas, A Platform I'm working with my team.
+🌱 Thinking of releasing it till 2030.
+👯Would Love to talk to some Investors🤑🤑
