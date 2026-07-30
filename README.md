@@ -3,7 +3,9 @@
 I am Aarush Bhujel.
 
 🔭Currently Working On some projects. Mainly on BaalVikas, A Platform I'm working with my team.
+
 🌱 Thinking of releasing it till 2030.
+
 👯Would Love to talk to some Investors🤑🤑
 
 
